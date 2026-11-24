@@ -1,0 +1,13 @@
+/* Hen & Rooster styles. Only the bird is drawn; the container stays transparent. */
+.hen { position: absolute; left: 0; top: 0; will-change: transform; pointer-events: none; z-index: 2; }
+.hen-rig { position: absolute; left: 0; top: 0; }
+.hen-rig img { position: absolute; display: block; user-select: none; -webkit-user-drag: none; }
+.hen-shadow { position: absolute; border-radius: 50%; pointer-events: none; z-index: 1;
+  background: radial-gradient(closest-side, rgba(120, 70, 30, .28), rgba(120, 70, 30, 0)); }
+.hen-hole { position: absolute; border-radius: 50%; pointer-events: none; z-index: 0; transition: opacity 4s linear;
+  background: radial-gradient(closest-side, #6b3d1d 0%, #8c5428 55%, rgba(160, 100, 50, .55) 80%, rgba(160, 100, 50, 0) 100%); }
+.hen-dirt { position: absolute; left: 0; top: 0; border-radius: 40% 60% 50% 50%; pointer-events: none; z-index: 3; }
+.hen-feather { position: absolute; left: 0; top: 0; width: 14px; height: 5px; border-radius: 50%; opacity: .85; pointer-events: none; z-index: 3; }
+.hen-bok { position: absolute; z-index: 4; pointer-events: none; white-space: nowrap;
+  font: bold 18px "Comic Sans MS", "Chalkboard SE", "Segoe Print", cursive, sans-serif; color: #b5532a;
+  background: #fffaf2; border: 2px solid #d8956f; border-radius: 14px; padding: 2px 9px; transition: opacity .4s, transform .4s; }

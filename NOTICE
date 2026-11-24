@@ -1,0 +1,18 @@
+Sparky Chicken
+Copyright (c) 2026 Starclyffe Inc.
+
+Third-party components used by Sparky Chicken:
+
+- WireGuard tools (wg, wg-quick), installed separately by the user for
+  the Terminal version of sparky:
+    Windows: installer from https://www.wireguard.com/install
+    macOS:   brew install wireguard-tools
+    Linux:   sudo apt install wireguard-tools resolvconf
+  WireGuard is a registered trademark of Jason A. Donenfeld.
+
+- The Go standard library (including crypto/mlkem and crypto/hkdf),
+  compiled into the sparky binary.
+  Copyright (c) 2009 The Go Authors. All rights reserved.
+  BSD 3-Clause License: https://go.dev/LICENSE
+
+Standards: NIST FIPS 203 (ML-KEM).
