@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sparky Chicken</title>
+<link rel="icon" href="icons/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1C1A5E;--ink2:#4B4366;--line:#E8E4F2;--red:#D20001;--soft:#FFF6D8}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 "Atkinson Hyperlegible",system-ui,sans-serif}
+header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0}
+.bar{max-width:820px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:22px "Young Serif",Georgia,serif;color:var(--ink)}
+.brand img{width:34px;height:34px}
+.lang{display:flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:#fff;color:var(--ink);font:700 14px "Atkinson Hyperlegible",sans-serif;padding:6px 14px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+main{max-width:820px;margin:0 auto;padding:40px 20px 80px}
+h1{font:400 clamp(32px,5vw,46px)/1.1 "Young Serif",Georgia,serif;margin:0 0 8px}
+h2{font:400 24px/1.2 "Young Serif",Georgia,serif;margin:36px 0 10px}
+p,li{color:var(--ink2)}ul{padding-left:22px}li{margin:6px 0}
+.date{color:var(--ink2);font-size:15px;margin-bottom:24px}
+.box{background:var(--soft);border-radius:14px;padding:16px 20px;margin:20px 0}
+a{color:var(--ink)}footer{border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+footer .bar{justify-content:flex-start;gap:18px;flex-wrap:wrap}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="./"><img src="assets/logo.svg" alt="">Sparky Chicken</a>
+<div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="es" aria-pressed="false">ES</button></div></div></header>
+<main>
+<article data-lang="en">
+<h1>Terms of service</h1>
+<p class="date">Effective December 10, 2026</p>
+<div class="box"><p>In short: a $5 coffee buys one month of Sparky Chicken for the account number you write in the coffee message. Use it legally. It's a small service in beta, so we can't promise it will always work, and we keep as little about you as we can.</p></div>
+
+<h2>1. Who we are</h2>
+<p>Sparky Chicken is a VPN service run by Starclyffe Inc., 1209 S. 10th St., Suite A, Unit 583, McAllen, TX 78501, United States ("we", "us"). Contact: <a href="mailto:info@starclyffe.com">info@starclyffe.com</a>. By downloading the app, creating an account or paying for time, you agree to these terms.</p>
+
+<h2>2. The service</h2>
+<p>Sparky Chicken sends your internet traffic through an encrypted tunnel to one of our exits (currently Dallas, United States, and Mexico City, Mexico), so websites see the exit's address instead of yours. The service is in beta. We do not promise that it will always be available, reach a given speed, or work with any particular website, app or streaming service.</p>
+
+<h2>3. Your account</h2>
+<ul>
+<li>Your account is a 16-digit number. There is no email and no password: anyone with the number can use the account and its paid time. Keep it private.</li>
+<li>We cannot recover a lost number, because we do not know who you are.</li>
+<li>One account can be used on up to 5 computers at a time.</li>
+<li>You must be at least 18 years old, or have permission from a parent or guardian, to buy time.</li>
+</ul>
+
+<h2>4. Paying</h2>
+<ul>
+<li>Each coffee ($5 USD) paid through our Buy Me a Coffee page adds one month (31 days) to the account number written in the coffee message. Time is added after the payment reaches us, usually within a few minutes.</li>
+<li>If you buy before your time runs out, the new month is added to the end of your current time.</li>
+<li>Nothing renews automatically. When your time runs out, the service stops for your account until you add more.</li>
+<li>If you forget the account number, email us the payment details and we will add the time by hand.</li>
+<li>Payments are handled by Buy Me a Coffee and its card processor under their own terms. We never see your card number.</li>
+<li>We may change the price for future purchases. Time you have already bought is not affected.</li>
+</ul>
+
+<h2>5. Refunds</h2>
+<p>If Sparky Chicken does not work for you, email us within 7 days of a payment and we will refund it; the time it added is removed. After 7 days, paid time is not refundable, except as described in section 8.</p>
+
+<h2>6. Acceptable use</h2>
+<p>You may not use Sparky Chicken to:</p>
+<ul>
+<li>break any law that applies to you, to us, or to the countries where our exits are;</li>
+<li>attack, scan, flood or break into other computers or networks;</li>
+<li>send spam, phishing or malware;</li>
+<li>infringe copyrights or other rights;</li>
+<li>share, request or store child sexual abuse material;</li>
+<li>harass or threaten anyone;</li>
+<li>resell or share the service as part of a commercial offer without our written permission.</li>
+</ul>
+<p>If an account is used this way, we may switch it off without a refund.</p>
+
+<h2>7. Requests from authorities</h2>
+<p>We follow valid legal requests. Because of how Sparky Chicken is built (see the <a href="privacy.html">privacy policy</a>), we do not have records of the websites you visit, and in most cases we cannot link activity to a person.</p>
+
+<h2>8. Changes and shutdown</h2>
+<p>We may change, pause or stop the service, including adding or removing exits. If we shut Sparky Chicken down for good, we will refund the unused whole months of paid accounts that contact us within 60 days of the shutdown notice.</p>
+
+<h2>9. No warranty and limits of liability</h2>
+<p>Sparky Chicken is provided "as is" and "as available", without warranties of any kind, to the fullest extent the law allows. A VPN reduces some risks but does not make you anonymous or protect you from everything. To the fullest extent the law allows, we are not liable for indirect, incidental or consequential damages, and our total liability for any claim is limited to the amount you paid us in the 3 months before the claim.</p>
+
+<h2>10. Law and disputes</h2>
+<p>These terms are governed by the laws of the State of Texas, United States, without regard to its conflict-of-law rules. Disputes will be heard in the state or federal courts located in Hidalgo County, Texas, unless the law of your country gives you the right to bring a claim where you live.</p>
+
+<h2>11. Changes to these terms</h2>
+<p>We may update these terms. The new version will be posted on this page with a new effective date. Using the service or buying time after that means you accept the new version.</p>
+
+<h2>12. Language</h2>
+<p>These terms are offered in English and Spanish. If the two versions differ, the English version controls.</p>
+</article>
+<article data-lang="es" hidden>
+<h1>Términos del servicio</h1>
+<p class="date">Vigentes desde el 10 de diciembre de 2026</p>
+<div class="box"><p>En corto: un café de $5 compra un mes de Sparky Chicken para el número de cuenta que escribas en el mensaje del café. Úsalo de forma legal. Es un servicio pequeño en versión beta, así que no podemos prometer que siempre funcione, y guardamos lo menos posible sobre ti.</p></div>
+
+<h2>1. Quiénes somos</h2>
+<p>Sparky Chicken es un servicio de VPN operado por Starclyffe Inc., 1209 S. 10th St., Suite A, Unit 583, McAllen, TX 78501, Estados Unidos ("nosotros"). Contacto: <a href="mailto:info@starclyffe.com">info@starclyffe.com</a>. Al descargar la app, crear una cuenta o pagar tiempo, aceptas estos términos.</p>
+
+<h2>2. El servicio</h2>
+<p>Sparky Chicken envía tu tráfico de internet por un túnel cifrado a una de nuestras salidas (hoy Dallas, Estados Unidos, y Ciudad de México, México), para que los sitios vean la dirección de la salida y no la tuya. El servicio está en versión beta. No prometemos que esté siempre disponible, que alcance cierta velocidad ni que funcione con un sitio, app o servicio de streaming en particular.</p>
+
+<h2>3. Tu cuenta</h2>
+<ul>
+<li>Tu cuenta es un número de 16 dígitos. No hay correo ni contraseña: quien tenga el número puede usar la cuenta y su tiempo pagado. Mantenlo privado.</li>
+<li>No podemos recuperar un número perdido, porque no sabemos quién eres.</li>
+<li>Una cuenta se puede usar en hasta 5 computadoras a la vez.</li>
+<li>Para comprar tiempo debes tener al menos 18 años o el permiso de tu madre, padre o tutor.</li>
+</ul>
+
+<h2>4. Pagos</h2>
+<ul>
+<li>Cada café ($5 USD) pagado en nuestra página de Buy Me a Coffee suma un mes (31 días) al número de cuenta escrito en el mensaje del café. El tiempo se suma cuando nos llega el pago, normalmente en unos minutos.</li>
+<li>Si compras antes de que se acabe tu tiempo, el nuevo mes se suma al final de tu tiempo actual.</li>
+<li>Nada se renueva solo. Cuando se acaba tu tiempo, el servicio se detiene para tu cuenta hasta que sumes más.</li>
+<li>Si olvidaste el número de cuenta, escríbenos con los datos del pago y sumaremos el tiempo a mano.</li>
+<li>Los pagos los procesan Buy Me a Coffee y su procesador de tarjetas bajo sus propios términos. Nunca vemos el número de tu tarjeta.</li>
+<li>Podemos cambiar el precio de compras futuras. El tiempo que ya compraste no cambia.</li>
+</ul>
+
+<h2>5. Reembolsos</h2>
+<p>Si Sparky Chicken no te funciona, escríbenos dentro de los 7 días siguientes a un pago y te lo reembolsamos; el tiempo que sumó se quita. Después de 7 días el tiempo pagado no es reembolsable, salvo lo que dice la sección 8.</p>
+
+<h2>6. Uso aceptable</h2>
+<p>No puedes usar Sparky Chicken para:</p>
+<ul>
+<li>violar cualquier ley que te aplique a ti, a nosotros o a los países donde están nuestras salidas;</li>
+<li>atacar, escanear, saturar o entrar sin permiso a otras computadoras o redes;</li>
+<li>enviar spam, phishing o malware;</li>
+<li>violar derechos de autor u otros derechos;</li>
+<li>compartir, pedir o guardar material de abuso sexual infantil;</li>
+<li>acosar o amenazar a alguien;</li>
+<li>revender o compartir el servicio como parte de una oferta comercial sin nuestro permiso por escrito.</li>
+</ul>
+<p>Si una cuenta se usa así, podemos apagarla sin reembolso.</p>
+
+<h2>7. Solicitudes de autoridades</h2>
+<p>Atendemos solicitudes legales válidas. Por cómo está hecho Sparky Chicken (ver el <a href="privacy.html">aviso de privacidad</a>), no tenemos registros de los sitios que visitas y, en la mayoría de los casos, no podemos relacionar una actividad con una persona.</p>
+
+<h2>8. Cambios y cierre</h2>
+<p>Podemos cambiar, pausar o detener el servicio, incluso agregar o quitar salidas. Si cerramos Sparky Chicken de forma definitiva, reembolsaremos los meses completos no usados de las cuentas pagadas que nos escriban dentro de los 60 días siguientes al aviso de cierre.</p>
+
+<h2>9. Sin garantía y límites de responsabilidad</h2>
+<p>Sparky Chicken se ofrece "tal cual" y "según disponibilidad", sin garantías de ningún tipo, en la medida máxima que permita la ley. Una VPN reduce algunos riesgos, pero no te hace anónimo ni te protege de todo. En la medida máxima que permita la ley, no respondemos por daños indirectos, incidentales o consecuenciales, y nuestra responsabilidad total por cualquier reclamación se limita a lo que nos pagaste en los 3 meses anteriores a la reclamación.</p>
+
+<h2>10. Ley aplicable y controversias</h2>
+<p>Estos términos se rigen por las leyes del Estado de Texas, Estados Unidos, sin aplicar sus reglas de conflicto de leyes. Las controversias se resolverán en los tribunales estatales o federales del Condado de Hidalgo, Texas, salvo que la ley de tu país te dé derecho a demandar donde vives.</p>
+
+<h2>11. Cambios a estos términos</h2>
+<p>Podemos actualizar estos términos. La nueva versión se publicará en esta página con una nueva fecha de vigencia. Si usas el servicio o compras tiempo después de eso, aceptas la nueva versión.</p>
+
+<h2>12. Idioma</h2>
+<p>Estos términos se ofrecen en inglés y en español. Si las dos versiones difieren, prevalece la versión en inglés.</p>
+</article>
+</main>
+<footer><div class="bar"><a href="./">Sparky Chicken</a><a href="terms.html">Terms · Términos</a><a href="privacy.html">Privacy · Privacidad</a><a href="mailto:info@starclyffe.com">info@starclyffe.com</a><span>© 2026 Starclyffe Inc.</span></div></footer>
+
+<script>
+(function(){
+ var q=new URLSearchParams(location.search).get('lang');
+ var saved=null;try{saved=localStorage.getItem('sc-lang')}catch(e){}
+ var lang=q||saved||((navigator.language||'en').toLowerCase().startsWith('es')?'es':'en');
+ function set(l){lang=l;document.documentElement.lang=l;
+  document.querySelectorAll('[data-lang]').forEach(function(e){e.hidden=e.getAttribute('data-lang')!==l});
+  document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
+  document.title=document.querySelector('[data-lang="'+l+'"] h1').textContent+' · Sparky Chicken';
+  try{localStorage.setItem('sc-lang',l)}catch(e){}}
+ document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.l)}});
+ set(lang);
+})();
+</script>
+</body>
+</html>
