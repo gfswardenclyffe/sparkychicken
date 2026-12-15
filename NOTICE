@@ -1,18 +1,60 @@
 Sparky Chicken
-Copyright (c) 2026 Starclyffe Inc.
+Copyright (c) 2026 Starclyffe Inc. All rights reserved.
 
 Third-party components used by Sparky Chicken:
 
-- WireGuard tools (wg, wg-quick), installed separately by the user for
-  the Terminal version of sparky:
+- wireguard-go (golang.zx2c4.com/wireguard), the tunnel engine built into
+  the Sparky Chicken service.
+  Copyright (C) 2017-2025 WireGuard LLC. MIT License.
+
+- winipcfg (from golang.zx2c4.com/wireguard/windows/tunnel/winipcfg),
+  Windows network settings, in sparky/winipcfg.
+  Copyright (C) 2019-2026 WireGuard LLC. MIT License.
+
+- wireguard.dll (wireguard-nt 1.1), the Windows tunnel driver, shipped
+  unmodified next to sparky.exe and used only through its published API,
+  under the WireGuard Prebuilt Binaries License (wireguard-license.txt).
+  Copyright (C) WireGuard LLC. WireGuard is a registered trademark of
+  Jason A. Donenfeld.
+
+- The Go standard library and golang.org/x/sys, golang.org/x/crypto,
+  golang.org/x/net. Copyright (c) 2009 The Go Authors. BSD 3-Clause License:
+  https://go.dev/LICENSE
+
+- Electron (the desktop app's window), MIT License, Copyright (c) Electron
+  contributors and GitHub Inc. It includes Chromium, whose licenses are in
+  LICENSES.chromium.html in the app folder.
+
+- Young Serif (Copyright 2023 The Young Serif Project Authors) and Atkinson
+  Hyperlegible (Copyright 2020 Braille Institute of America), SIL Open Font
+  License 1.1: https://openfontlicense.org
+
+- For the Terminal version of sparky only, the WireGuard tools (wg,
+  wg-quick), installed separately by the user:
     Windows: installer from https://www.wireguard.com/install
     macOS:   brew install wireguard-tools
     Linux:   sudo apt install wireguard-tools resolvconf
-  WireGuard is a registered trademark of Jason A. Donenfeld.
 
-- The Go standard library (including crypto/mlkem and crypto/hkdf),
-  compiled into the sparky binary.
-  Copyright (c) 2009 The Go Authors. All rights reserved.
-  BSD 3-Clause License: https://go.dev/LICENSE
+WireGuard is a registered trademark of Jason A. Donenfeld.
+
+MIT License text (wireguard-go, winipcfg, Electron):
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to
+  deal in the Software without restriction, including without limitation the
+  rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+  sell copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+  IN THE SOFTWARE.
 
 Standards: NIST FIPS 203 (ML-KEM).
