@@ -20,7 +20,7 @@ A simple VPN with its own servers in Dallas (US) and Mexico City (MX), by Starcl
 
 ## Help
 
-Email info@starclyffe.com
+Email sparkycontact@starclyffe.com
 
 - Terms: https://sparkychicken.starclyffe.com/terms.html
 - Privacy: https://sparkychicken.starclyffe.com/privacy.html
