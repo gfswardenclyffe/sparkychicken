@@ -51,6 +51,10 @@ nav a{text-decoration:none;color:var(--ink2)}nav a:hover{color:var(--ink)}
 .hero .wrap>div{max-width:720px}
 .hero .lede{font-size:clamp(18px,1.6vw,20px);color:var(--ink2);max-width:34em}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-price{font-size:18px;color:var(--ink2);margin:0}.hero-price b{font:400 30px "Young Serif",Georgia,serif;color:var(--ink)}
+.plans-list{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:6px}
+.waitlist{display:grid;gap:12px;max-width:420px}.waitlist label{display:grid;gap:4px;font-weight:700}.waitlist select,.waitlist input{font:16px "Atkinson Hyperlegible",sans-serif;padding:10px 12px;border:2px solid var(--line);border-radius:12px}
+.consent[hidden]{display:none}.consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;margin:0 auto;background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 18px;box-shadow:0 8px 30px #1c1a5e33;display:grid;gap:10px;font-size:15px}.consent .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.consent .btn{min-height:40px;padding:0 18px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 26px;color:var(--ink2);font-size:15px}
 .meta b{color:var(--ink)}
 .yard{position:relative;margin-top:-8px;height:clamp(320px,36vw,500px);overflow:hidden;background:url(assets/fence.webp) repeat-x left bottom 64px/auto clamp(84px,9vw,118px)}
@@ -135,10 +139,12 @@ footer .soon{font-size:12px;background:#ffffff1f;border-radius:999px;padding:1px
  <div class="hero">
   <div class="wrap">
    <div style="display:grid;gap:22px">
-    <h1 data-i18n="h1">Private internet. Private chickens.</h1>
-    <p class="lede" data-i18n="lede">A secure connection, so you can watch your chickens in peace.</p>
+    <p class="kicker" data-i18n="h1k">Private internet. Private chickens.</p>
+    <h1 data-i18n="h1">Your US IP from Mexico.</h1>
+    <p class="lede" data-i18n="lede">Browse from Mexico as if you were in Dallas, or from the US as if you were in Mexico City. Private, post-quantum, and no email needed.</p>
+    <p class="hero-price"><b>$5</b> <span data-i18n="pr_per">per month</span> · <span data-i18n="hero_plans">6 and 12 months prepaid too</span></p>
     <div class="cta">
-     <a class="btn" href="#download" data-i18n="cta_dl">Download Sparky Chicken</a>
+     <a class="btn" id="hero-dl" href="#download" data-i18n="cta_dl">Download Sparky Chicken</a>
      <a class="btn ghost" href="#how" data-i18n="cta_more">How to use it</a>
     </div>
     <p class="meta"><span><b data-i18n="m1b">Exits:</b> <span data-i18n="m1">Dallas and Mexico City</span></span><span><b data-i18n="m3b">Price:</b> <span data-i18n="m3">$5 a month</span></span></p>
@@ -200,8 +206,14 @@ footer .soon{font-size:12px;background:#ffffff1f;border-radius:999px;padding:1px
     <div class="info">
      <h3 data-i18n="ph_h">iPhone and Android are coming.</h3>
      <p data-i18n="ph_p">The phone apps are next on the list. Email us and we'll write back the moment they're ready.</p>
-     <a class="btn big" href="mailto:info@starclyffe.com?subject=Sparky%20Chicken" data-i18n="invite">Email us</a>
-     <p class="small">info@starclyffe.com</p>
+     <form id="waitlist" class="waitlist">
+      <label><span data-i18n="wl_phone">My phone</span>
+       <select name="platform"><option value="iphone">iPhone</option><option value="android">Android</option></select></label>
+      <label><span data-i18n="wl_contact">Email or account number (optional)</span>
+       <input name="contact" type="text" maxlength="120" autocomplete="email"></label>
+      <button class="btn big" type="submit" data-i18n="wl_btn">Tell me when it's ready</button>
+      <p class="small" id="wl-msg" role="status"></p>
+     </form>
     </div>
     <div class="shot"><img src="assets/app-welcome.webp" alt="The Sparky Chicken welcome screen" width="380" height="720" loading="lazy"></div>
    </div>
@@ -212,19 +224,30 @@ footer .soon{font-size:12px;background:#ffffff1f;border-radius:999px;padding:1px
   <div class="wrap">
    <p class="kicker" data-i18n="pr_k">Pricing</p>
    <h2 data-i18n="pr_h">One fair price.</h2>
-   <p class="intro" data-i18n="pr_i">The same price for everyone, every month. No contracts and no upsells.</p>
+   <p class="intro" data-i18n="pr_i">The same price for everyone. Pay monthly, or prepay 6 or 12 months.</p>
    <div class="price-card">
     <span class="free" data-i18n="pr_free">No contracts</span>
     <p class="price">$5<small data-i18n="pr_per">per month</small></p>
-    <p data-i18n="pr_p">Open the app and tap Create account. Then buy a $5 coffee with your account number in the coffee message. Each coffee adds one month, and your time arrives in a minute or two.</p>
+    <ul class="plans-list">
+     <li><b data-i18n="pl_m">Monthly</b> · $5 · <span data-i18n="pl_m_n">renews by card, cancel anytime</span></li>
+     <li><b data-i18n="pl_6">6 months</b> · $30 · <span data-i18n="pl_once">paid once</span></li>
+     <li><b data-i18n="pl_12">12 months</b> · $60 · <span data-i18n="pl_once">paid once</span></li>
+    </ul>
+    <p data-i18n="pr_p">Create your account in the app, then pay by card (US, Mexico or international), Apple Pay, Google Pay, Zelle, bank transfer (ACH, wire, SPEI) or a coffee. Card payments add your time in about a minute.</p>
     <div class="row">
-     <a class="btn" id="coffee-link" href="https://buymeacoffee.com/sparkychicken" target="_blank" rel="noopener" data-i18n="cf_btn">Buy us a coffee</a>
-     <a class="btn ghost" href="mailto:info@starclyffe.com?subject=Sparky%20Chicken" data-i18n="invite">Email us</a>
+     <a class="btn" id="pay-link" href="https://api.starclyffe.com/pay" data-i18n="pay_btn">Add time to my account</a>
+     <a class="btn ghost" href="mailto:sparkycontact@starclyffe.com?subject=Sparky%20Chicken" data-i18n="invite">Email us</a>
     </div>
    </div>
   </div>
  </section>
 </main>
+
+<div id="consent" class="consent" role="dialog" aria-live="polite" aria-label="Cookies" hidden>
+ <p data-i18n="ck_p">We use one cookie to know which ad brought you here, so we only pay for ads that work. It never sees what you do in the VPN.</p>
+ <div class="row"><button class="btn" id="ck-yes" data-i18n="ck_yes">OK</button><button class="btn ghost" id="ck-no" data-i18n="ck_no">No thanks</button>
+ <a href="privacy.html#ads" data-i18n="ck_more">Learn more</a></div>
+</div>
 
 <footer>
  <div class="wrap">
@@ -248,10 +271,10 @@ footer .soon{font-size:12px;background:#ffffff1f;border-radius:999px;padding:1px
    <div>
     <h2 data-i18n="f_addr">Address</h2>
     <address>
-     <b>Starclyffe Inc.</b>
+     <b>Sparky Chicken by Wardenclyffe, Inc.</b>
      <span><b data-i18n="f_tx">Texas office</b><br>1209 S. 10th St., Suite A, Unit 583<br>McAllen, TX 78501</span>
      <span><b data-i18n="f_ca">California office</b><br>849 N Lake Ave, Unit 254<br>Pasadena, CA 91104</span>
-     <a href="mailto:info@starclyffe.com">info@starclyffe.com</a>
+     <a href="mailto:sparkycontact@starclyffe.com">sparkycontact@starclyffe.com</a>
     </address>
    </div>
    <div>
@@ -273,31 +296,31 @@ footer .soon{font-size:12px;background:#ffffff1f;border-radius:999px;padding:1px
 {
 const I18N={
 en:{nav_how:"How to use",nav_dl:"Download",nav_price:"Pricing",
-h1:"Private internet. Private chickens.",lede:"A secure connection, so you can watch your chickens in peace.",
+h1k:"Private internet. Private chickens.",h1:"Your US IP from Mexico.",lede:"Browse from Mexico as if you were in Dallas, or from the US as if you were in Mexico City. Private, post-quantum, and no email needed.",hero_plans:"6 and 12 months prepaid too",dl_win:"Download for Windows",dl_mac:"Download for Mac",
 cta_dl:"Download Sparky Chicken",cta_more:"How to use it",m1b:"Exits:",m1:"Dallas and Mexico City",m3b:"Price:",m3:"$5 a month",
 how_k:"How to use it",how_h:"Three steps and you're through the tunnel.",
 u1h:"Create your account",u1p:"Install the app and tap Create account. You get a 16-digit number: that's your whole account, with no email and no password.",
 u2h:"Pick where you appear",u2p:"Choose Dallas or Mexico City. Websites will see you there instead of where you really are.",
 u3h:"Press Connect",u3p:"In a few seconds you're protected, with a post-quantum key on top. Tap Check my privacy anytime to see what websites can still learn.",
 dl_k:"Download",dl_h:"Get Sparky Chicken.",phone:"Phone",win_h:"Sparky Chicken for Windows",mac_h:"Sparky Chicken for macOS",beta:"Beta version 0.5",dl_btn:"Download",arm:"For ARM computers",intel:"For Intel Macs",win_first:"First time: if Windows shows \"Windows protected your PC\", choose More info, then Run anyway.",mac_first:"Open the download and drag Sparky Chicken to Applications. First time: if your Mac says it can't check the app, open System Settings, Privacy & Security, and choose Open Anyway.",
-ph_h:"iPhone and Android are coming.",ph_p:"The phone apps are next on the list. Email us and we'll write back the moment they're ready.",invite:"Email us",
+ph_h:"iPhone and Android are coming.",ph_p:"The phone apps are next on the list. Join the waitlist and we'll let you know.",wl_phone:"My phone",wl_contact:"Email or account number (optional)",wl_btn:"Tell me when it's ready",wl_ok:"You're on the list. Thank you!",wl_err:"That didn't work. Try again, or email sparkycontact@starclyffe.com.",ck_p:"We use one cookie to know which ad brought you here, so we only pay for ads that work. It never sees what you do in the VPN.",ck_yes:"OK",ck_no:"No thanks",ck_more:"Learn more",invite:"Email us",
 
-pr_k:"Pricing",pr_h:"One fair price.",pr_i:"The same price for everyone, every month. No contracts and no upsells.",pr_free:"No contracts",pr_per:"per month",
-pr_p:"Open the app and tap Create account. Then buy a $5 coffee with your account number in the coffee message. Each coffee adds one month, and your time arrives in a minute or two.",cf_btn:"Buy us a coffee",
+pr_k:"Pricing",pr_h:"One fair price.",pr_i:"The same price for everyone. Pay monthly, or prepay 6 or 12 months.",pl_m:"Monthly",pl_m_n:"renews by card, cancel anytime",pl_6:"6 months",pl_12:"12 months",pl_once:"paid once",pay_btn:"Add time to my account",pr_free:"No contracts",pr_per:"per month",
+pr_p:"Create your account in the app, then pay by card (US, Mexico or international), Apple Pay, Google Pay, Zelle, bank transfer (ACH, wire, SPEI) or a coffee. Card payments add your time in about a minute.",cf_btn:"Buy us a coffee",
 f_src:"Source code",f_pol:"Policies",f_priv:"Privacy policy",f_terms:"Terms of service",f_logs:"No-logs policy",soon:"soon",f_addr:"Address",f_tx:"Texas office",f_ca:"California office",f_follow:"Follow us",f_lang:"Language",
 legal:"© 2026 Team Starclyffe. All rights reserved.",legal2:"Sparky Chicken was born from the need for privacy in the coop, and the chickens support it."},
 es:{nav_how:"Cómo usarla",nav_dl:"Descargar",nav_price:"Precio",
-h1:"Internet privado. Gallinas privadas.",lede:"Una conexión segura para que veas a tus gallinas en paz.",
+h1k:"Internet privado. Gallinas privadas.",h1:"Tu IP de México desde Estados Unidos.",lede:"Navega desde EE. UU. como si estuvieras en Ciudad de México, o desde México como si estuvieras en Dallas. Privado, post-cuántico y sin correo.",hero_plans:"también 6 y 12 meses por adelantado",dl_win:"Descargar para Windows",dl_mac:"Descargar para Mac",
 cta_dl:"Descargar Sparky Chicken",cta_more:"Cómo usarla",m1b:"Salidas:",m1:"Dallas y Ciudad de México",m3b:"Precio:",m3:"$5 al mes",
 how_k:"Cómo usarla",how_h:"Tres pasos y ya estás dentro del túnel.",
 u1h:"Crea tu cuenta",u1p:"Instala la app y toca Crear cuenta. Recibes un número de 16 dígitos: esa es toda tu cuenta, sin correo y sin contraseña.",
 u2h:"Elige dónde apareces",u2p:"Escoge Dallas o Ciudad de México. Los sitios web te verán ahí en lugar de donde estás de verdad.",
 u3h:"Presiona Conectar",u3p:"En unos segundos estás protegido, con una llave poscuántica encima. Toca Revisar mi privacidad cuando quieras para ver qué pueden saber todavía los sitios.",
 dl_k:"Descargar",dl_h:"Consigue Sparky Chicken.",phone:"Celular",win_h:"Sparky Chicken para Windows",mac_h:"Sparky Chicken para macOS",beta:"Versión beta 0.5",dl_btn:"Descargar",arm:"Para computadoras ARM",intel:"Para Mac con Intel",win_first:"La primera vez: si Windows muestra \"Windows protegió tu PC\", elige Más información y luego Ejecutar de todas formas.",mac_first:"Abre la descarga y arrastra Sparky Chicken a Aplicaciones. La primera vez: si tu Mac dice que no puede verificar la app, abre Configuración del Sistema, Privacidad y seguridad, y elige Abrir de todos modos.",
-ph_h:"iPhone y Android vienen en camino.",ph_p:"Las apps para celular son lo siguiente. Escríbenos y te avisamos en cuanto estén listas.",invite:"Escríbenos",
+ph_h:"iPhone y Android vienen en camino.",ph_p:"Las apps para celular son lo siguiente. Únete a la lista y te avisamos.",wl_phone:"Mi celular",wl_contact:"Correo o número de cuenta (opcional)",wl_btn:"Avísame cuando esté lista",wl_ok:"Ya estás en la lista. ¡Gracias!",wl_err:"No funcionó. Intenta otra vez o escribe a sparkycontact@starclyffe.com.",ck_p:"Usamos una cookie para saber qué anuncio te trajo, y así solo pagamos anuncios que funcionan. Nunca ve lo que haces en la VPN.",ck_yes:"Aceptar",ck_no:"No, gracias",ck_more:"Más información",invite:"Escríbenos",
 
-pr_k:"Precio",pr_h:"Un precio justo.",pr_i:"El mismo precio para todos, cada mes. Sin contratos ni extras.",pr_free:"Sin contratos",pr_per:"al mes",
-pr_p:"Abre la app y toca Crear cuenta. Luego invítanos un café de $5 con tu número de cuenta en el mensaje del café. Cada café suma un mes y tu tiempo llega en uno o dos minutos.",cf_btn:"Invítanos un café",
+pr_k:"Precio",pr_h:"Un precio justo.",pr_i:"El mismo precio para todos. Paga cada mes, o adelanta 6 o 12 meses.",pl_m:"Mensual",pl_m_n:"se renueva con tarjeta, cancela cuando quieras",pl_6:"6 meses",pl_12:"12 meses",pl_once:"un solo pago",pay_btn:"Agregar tiempo a mi cuenta",pr_free:"Sin contratos",pr_per:"al mes",
+pr_p:"Crea tu cuenta en la app y paga con tarjeta (de EE. UU., México o internacional), Apple Pay, Google Pay, Zelle, transferencia (ACH, wire, SPEI) o un café. Con tarjeta, tu tiempo se suma en un minuto.",cf_btn:"Invítanos un café",
 f_src:"Código fuente",f_pol:"Políticas",f_priv:"Aviso de privacidad",f_terms:"Términos de servicio",f_logs:"Política sin registros",soon:"pronto",f_addr:"Dirección",f_tx:"Oficina en Texas",f_ca:"Oficina en California",f_follow:"Síguenos",f_lang:"Idioma",
 legal:"© 2026 Team Starclyffe. Todos los derechos reservados.",legal2:"Sparky Chicken nació de la necesidad de privacidad en el gallinero, y las gallinas la apoyan."}};
 let lang='en';
@@ -314,6 +337,29 @@ function pick(tab){tabs.forEach(x=>{const on=x===tab;x.setAttribute('aria-select
 tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>pick(tab));tab.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];pick(n);n.focus();}});});
 const ua=(navigator.userAgent||'').toLowerCase();
 if(/iphone|ipad|android/.test(ua))pick(document.getElementById('tab-phone'));else if(ua.includes('mac'))pick(document.getElementById('tab-mac'));else pick(tabs[0]);
+// Hero button: straight to the right download.
+const REL='https://github.com/gfswardenclyffe/sparkychicken/releases/latest/download/';
+const dl=document.getElementById('hero-dl');
+function heroDl(){if(/iphone|ipad|android/.test(ua))return;if(ua.includes('mac')){dl.textContent=t('dl_mac');dl.href='#download';}else if(ua.includes('windows')){dl.textContent=t('dl_win');dl.href=REL+'Sparky-Chicken-Setup-x64.exe';}}
+heroDl();document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',heroDl));
+// Ad tracking: only with consent. The ad click ID and UTM tags go in one
+// first-party cookie on .starclyffe.com, which the pay page reads.
+const qs=new URLSearchParams(location.search),keys=['gclid','fbclid','utm_source','utm_medium','utm_campaign','utm_content'];
+if(keys.some(k=>qs.get(k))){try{sessionStorage.setItem('sc-ad',JSON.stringify({G:qs.get('gclid')||'',F:qs.get('fbclid')||'',S:qs.get('utm_source')||'',M:qs.get('utm_medium')||'',C:qs.get('utm_campaign')||'',T:qs.get('utm_content')||'',At:Date.now()}));}catch(e){}}
+function saveAd(){let v=null;try{v=sessionStorage.getItem('sc-ad');}catch(e){}if(!v)return;
+ const b64=btoa(unescape(encodeURIComponent(v))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+ const dom=location.hostname.endsWith('starclyffe.com')?';domain=.starclyffe.com':'';
+ document.cookie='sc_attr='+b64+';path=/;max-age='+(90*86400)+';samesite=lax;secure'+dom;}
+let consent=null;try{consent=localStorage.getItem('sc-consent');}catch(e){}
+const banner=document.getElementById('consent');
+if(consent==='yes')saveAd();else if(consent!=='no')banner.hidden=false;
+function choose(c){try{localStorage.setItem('sc-consent',c);}catch(e){}banner.hidden=true;if(c==='yes')saveAd();else document.cookie='sc_attr=;path=/;max-age=0'+(location.hostname.endsWith('starclyffe.com')?';domain=.starclyffe.com':'');}
+document.getElementById('ck-yes').onclick=()=>choose('yes');document.getElementById('ck-no').onclick=()=>choose('no');
+// Phone waitlist.
+const wl=document.getElementById('waitlist'),wlm=document.getElementById('wl-msg');
+wl.addEventListener('submit',async e=>{e.preventDefault();const f=new FormData(wl);
+ try{const r=await fetch('https://api.starclyffe.com/v1/waitlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({platform:f.get('platform'),contact:f.get('contact')})});
+  if(!r.ok)throw 0;wlm.textContent=t('wl_ok');wl.querySelector('button').disabled=true;}catch(err){wlm.textContent=t('wl_err');}});
 }
 </script>
 <script src="chickens/js/yellow-hen-rig.js"></script>

@@ -34,25 +34,27 @@ footer .bar{justify-content:flex-start;gap:18px;flex-wrap:wrap}
 <main>
 <article data-lang="en">
 <h1>Privacy policy</h1>
-<p class="date">Effective December 10, 2026</p>
+<p class="date">Effective December 11, 2026</p>
 <div class="box"><p>In short: we don't know your name or email unless you tell us, and we don't keep records of the websites you visit. Here is exactly what we keep and why.</p></div>
 
 <h2>1. Who is responsible</h2>
-<p>Starclyffe Inc., 1209 S. 10th St., Suite A, Unit 583, McAllen, TX 78501, United States. Questions or requests: <a href="mailto:info@starclyffe.com">info@starclyffe.com</a>.</p>
+<p>Wardenclyffe, Inc., 1209 S. 10th St., Suite A, Unit 583, McAllen, TX 78501, United States. Questions or requests: <a href="mailto:sparkycontact@starclyffe.com">sparkycontact@starclyffe.com</a>.</p>
 
 <h2>2. What we do not collect</h2>
 <ul>
 <li>The websites, apps or services you use through the tunnel, and the content of your traffic.</li>
 <li>The questions your computer asks our name servers (DNS). Query logging is turned off.</li>
 <li>Your name, email, phone or password to create an account. An account is only a 16-digit number.</li>
-<li>Your card number. Buy Me a Coffee and its card processor handle payments.</li>
+<li>Your full card number. Stripe handles card payments.</li>
 </ul>
 
 <h2>3. What we keep, and why</h2>
 <ul>
 <li><b>Account:</b> the account number, when it was made, and the date your paid time ends. Needed to know whether the account may connect.</li>
 <li><b>Devices:</b> for each computer on the account, its public key (a code its app made) and the tunnel address it was given. Needed so our exits let that computer in. The matching private key never leaves your computer.</li>
-<li><b>Payments:</b> for each coffee, the Buy Me a Coffee payment number, the number of months, the date and the account it paid for. Needed for refunds and disputes.</li>
+<li><b>Payments:</b> for each payment, its reference at Stripe, Buy Me a Coffee or the bank, the amount, method, plan, date and the account it paid for. For card payments, Stripe gives us the email you type at checkout, used only for receipts and card problems. Needed for accounting, refunds and disputes.</li>
+<li><b>Where you came from (only if you accept the cookie):</b> see section 6.</li>
+<li><b>Phone waitlist:</b> the phone type and, if you give one, the email or account number to tell you when the app is ready.</li>
 <li><b>Coffees without an account number:</b> the name, email and message that Buy Me a Coffee sends us, so we can add the time by hand. We delete them once the time is added or the payment is refunded, and in any case within 90 days.</li>
 <li><b>Emails you send us:</b> kept only as long as needed to answer you.</li>
 </ul>
@@ -64,14 +66,15 @@ footer .bar{justify-content:flex-start;gap:18px;flex-wrap:wrap}
 <ul>
 <li>To our account server (api.starclyffe.com): your account number and your computer's public key, to create the account, check paid time and set up the tunnels.</li>
 <li>To Cloudflare (1.1.1.1): a request to see which internet address websites see, for the "Your visible IP" and "Check my privacy" screens.</li>
-<li>When you tap Buy us a coffee, your browser opens Buy Me a Coffee; what you enter there is covered by <a href="https://buymeacoffee.com/privacy-policy">their privacy policy</a>.</li>
+<li>When you tap Add time, your browser opens our pay page with your account number. Paying there by card takes you to Stripe; paying with a coffee takes you to Buy Me a Coffee. What you enter on those sites is covered by their own privacy policies (<a href="https://stripe.com/privacy">Stripe</a>, <a href="https://buymeacoffee.com/privacy-policy">Buy Me a Coffee</a>).</li>
 </ul>
 
-<h2>6. Website</h2>
-<p>This website is hosted on GitHub Pages and loads fonts from Google Fonts. Those services may record your internet address when you visit, under their own policies. We use no advertising trackers and no analytics cookies. The website remembers your language choice in your own browser.</p>
+<h2 data-anchor="ads">6. Website and ads</h2>
+<p>This website is hosted on GitHub Pages and loads fonts from Google Fonts. Those services may record your internet address when you visit, under their own policies. The website remembers your language and cookie choice in your own browser.</p>
+<p><b>The ad cookie.</b> If you arrive from one of our ads and press OK on the cookie notice, we save one cookie (sc_attr, for 90 days) with the ad's click ID (Google "gclid" or Meta "fbclid") and its campaign tags. If you then pay, we link it to that payment and tell Google or Meta only that the click led to a sale and its amount, so we can pay for the ads that work. We do not use Google's or Meta's tracking code (pixels) on our site, and nothing about your use of the VPN is ever shared. Ad click IDs are deleted after 90 days. If you press No thanks, nothing is saved.</p>
 
 <h2>7. Sharing</h2>
-<p>We do not sell or rent data. We share it only with the providers that run the service (our server host, Vultr; Buy Me a Coffee for payments) and with authorities when a valid legal request requires it, limited to what we have, as described above.</p>
+<p>We do not sell or rent data. We share it only with the providers that run the service (our server host, Vultr; Stripe and Buy Me a Coffee for payments; Google and Meta only as described in section 6) and with authorities when a valid legal request requires it, limited to what we have, as described above.</p>
 
 <h2>8. Where data is stored</h2>
 <p>Our servers are in the United States (Dallas) and Mexico (Mexico City). The account server runs in Mexico City.</p>
@@ -80,7 +83,7 @@ footer .bar{justify-content:flex-start;gap:18px;flex-wrap:wrap}
 <p>Account and device records stay while the account exists. Payment records are kept as long as tax and accounting rules require. You can ask us to delete your account at any time; any unused paid time is then lost.</p>
 
 <h2>10. Your rights</h2>
-<p>You can ask what we hold about your account number, ask us to correct it or delete it, or object to its use, by writing to <a href="mailto:info@starclyffe.com">info@starclyffe.com</a> with your account number. Depending on where you live (for example in Mexico under the Federal Law on the Protection of Personal Data Held by Private Parties, or in a US state with a privacy law), you may have more rights, and we will honor them.</p>
+<p>You can ask what we hold about your account number, ask us to correct it or delete it, or object to its use, by writing to <a href="mailto:sparkycontact@starclyffe.com">sparkycontact@starclyffe.com</a> with your account number. Depending on where you live (for example in Mexico under the Federal Law on the Protection of Personal Data Held by Private Parties, or in a US state with a privacy law), you may have more rights, and we will honor them.</p>
 
 <h2>11. Children</h2>
 <p>Sparky Chicken is not directed to children under 13, and we do not knowingly collect their personal data.</p>
@@ -90,25 +93,27 @@ footer .bar{justify-content:flex-start;gap:18px;flex-wrap:wrap}
 </article>
 <article data-lang="es" hidden>
 <h1>Aviso de privacidad</h1>
-<p class="date">Vigente desde el 10 de diciembre de 2026</p>
+<p class="date">Vigente desde el 11 de diciembre de 2026</p>
 <div class="box"><p>En corto: no sabemos tu nombre ni tu correo salvo que nos los digas, y no guardamos registros de los sitios que visitas. Aquí está exactamente lo que guardamos y por qué.</p></div>
 
 <h2>1. Responsable</h2>
-<p>Starclyffe Inc., 1209 S. 10th St., Suite A, Unit 583, McAllen, TX 78501, Estados Unidos. Dudas o solicitudes: <a href="mailto:info@starclyffe.com">info@starclyffe.com</a>.</p>
+<p>Wardenclyffe, Inc., 1209 S. 10th St., Suite A, Unit 583, McAllen, TX 78501, Estados Unidos. Dudas o solicitudes: <a href="mailto:sparkycontact@starclyffe.com">sparkycontact@starclyffe.com</a>.</p>
 
 <h2>2. Lo que no recopilamos</h2>
 <ul>
 <li>Los sitios, apps o servicios que usas por el túnel, ni el contenido de tu tráfico.</li>
 <li>Las consultas que tu computadora hace a nuestros servidores de nombres (DNS). El registro de consultas está apagado.</li>
 <li>Tu nombre, correo, teléfono o contraseña para crear una cuenta. Una cuenta es solo un número de 16 dígitos.</li>
-<li>El número de tu tarjeta. Los pagos los manejan Buy Me a Coffee y su procesador de tarjetas.</li>
+<li>El número completo de tu tarjeta. Stripe maneja los pagos con tarjeta.</li>
 </ul>
 
 <h2>3. Lo que guardamos y por qué</h2>
 <ul>
 <li><b>Cuenta:</b> el número de cuenta, cuándo se creó y la fecha en que termina tu tiempo pagado. Lo necesitamos para saber si la cuenta puede conectarse.</li>
 <li><b>Dispositivos:</b> por cada computadora de la cuenta, su llave pública (un código que hizo su app) y la dirección de túnel que se le asignó. Lo necesitamos para que nuestras salidas dejen entrar a esa computadora. La llave privada correspondiente nunca sale de tu computadora.</li>
-<li><b>Pagos:</b> por cada café, el número de pago de Buy Me a Coffee, los meses, la fecha y la cuenta que pagó. Lo necesitamos para reembolsos y aclaraciones.</li>
+<li><b>Pagos:</b> por cada pago, su referencia en Stripe, Buy Me a Coffee o el banco, el monto, el método, el plan, la fecha y la cuenta que pagó. En pagos con tarjeta, Stripe nos da el correo que escribes al pagar, que usamos solo para recibos y problemas con la tarjeta. Lo necesitamos para contabilidad, reembolsos y aclaraciones.</li>
+<li><b>De dónde llegaste (solo si aceptas la cookie):</b> ver la sección 6.</li>
+<li><b>Lista de espera para celular:</b> el tipo de celular y, si lo das, el correo o número de cuenta para avisarte cuando la app esté lista.</li>
 <li><b>Cafés sin número de cuenta:</b> el nombre, correo y mensaje que nos envía Buy Me a Coffee, para sumar el tiempo a mano. Los borramos cuando se suma el tiempo o se reembolsa el pago y, en todo caso, dentro de 90 días.</li>
 <li><b>Correos que nos envías:</b> se guardan solo lo necesario para responderte.</li>
 </ul>
@@ -120,14 +125,15 @@ footer .bar{justify-content:flex-start;gap:18px;flex-wrap:wrap}
 <ul>
 <li>A nuestro servidor de cuentas (api.starclyffe.com): tu número de cuenta y la llave pública de tu computadora, para crear la cuenta, revisar el tiempo pagado y configurar los túneles.</li>
 <li>A Cloudflare (1.1.1.1): una consulta para ver qué dirección de internet ven los sitios, para las pantallas "Tu IP visible" y "Revisar mi privacidad".</li>
-<li>Cuando tocas Invítanos un café, tu navegador abre Buy Me a Coffee; lo que escribas ahí se rige por <a href="https://buymeacoffee.com/privacy-policy">su aviso de privacidad</a>.</li>
+<li>Cuando tocas Agregar tiempo, tu navegador abre nuestra página de pago con tu número de cuenta. Si pagas con tarjeta, pasas a Stripe; si pagas con un café, a Buy Me a Coffee. Lo que escribas en esos sitios se rige por sus propios avisos de privacidad (<a href="https://stripe.com/privacy">Stripe</a>, <a href="https://buymeacoffee.com/privacy-policy">Buy Me a Coffee</a>).</li>
 </ul>
 
-<h2>6. Sitio web</h2>
-<p>Este sitio está alojado en GitHub Pages y carga tipografías de Google Fonts. Esos servicios pueden registrar tu dirección de internet cuando lo visitas, según sus propias políticas. No usamos rastreadores de publicidad ni cookies de analítica. El sitio recuerda tu idioma en tu propio navegador.</p>
+<h2 data-anchor="ads">6. Sitio web y anuncios</h2>
+<p>Este sitio está alojado en GitHub Pages y carga tipografías de Google Fonts. Esos servicios pueden registrar tu dirección de internet cuando lo visitas, según sus propias políticas. El sitio recuerda tu idioma y tu elección de cookies en tu propio navegador.</p>
+<p><b>La cookie de anuncios.</b> Si llegas desde uno de nuestros anuncios y aceptas el aviso de cookies, guardamos una cookie (sc_attr, por 90 días) con el identificador del clic del anuncio (de Google, "gclid", o de Meta, "fbclid") y sus etiquetas de campaña. Si luego pagas, la relacionamos con ese pago y solo le decimos a Google o Meta que el clic terminó en una venta y su monto, para pagar los anuncios que sí funcionan. No usamos el código de rastreo de Google ni de Meta (píxeles) en nuestro sitio, y nunca se comparte nada sobre tu uso de la VPN. Los identificadores de clic se borran después de 90 días. Si eliges "No, gracias", no se guarda nada.</p>
 
 <h2>7. Con quién compartimos</h2>
-<p>No vendemos ni rentamos datos. Solo los compartimos con los proveedores que hacen funcionar el servicio (nuestro proveedor de servidores, Vultr; Buy Me a Coffee para pagos) y con autoridades cuando una solicitud legal válida lo exige, limitado a lo que tenemos, como se describe arriba.</p>
+<p>No vendemos ni rentamos datos. Solo los compartimos con los proveedores que hacen funcionar el servicio (nuestro proveedor de servidores, Vultr; Stripe y Buy Me a Coffee para pagos; Google y Meta solo como dice la sección 6) y con autoridades cuando una solicitud legal válida lo exige, limitado a lo que tenemos, como se describe arriba.</p>
 
 <h2>8. Dónde se guardan los datos</h2>
 <p>Nuestros servidores están en Estados Unidos (Dallas) y México (Ciudad de México). El servidor de cuentas está en Ciudad de México.</p>
@@ -136,7 +142,7 @@ footer .bar{justify-content:flex-start;gap:18px;flex-wrap:wrap}
 <p>Los registros de cuenta y dispositivos se guardan mientras exista la cuenta. Los registros de pago se guardan el tiempo que exijan las reglas fiscales y contables. Puedes pedirnos borrar tu cuenta en cualquier momento; el tiempo pagado no usado se pierde.</p>
 
 <h2>10. Tus derechos</h2>
-<p>Puedes pedir saber qué tenemos sobre tu número de cuenta, corregirlo, borrarlo u oponerte a su uso (derechos ARCO), escribiendo a <a href="mailto:info@starclyffe.com">info@starclyffe.com</a> con tu número de cuenta. Según dónde vivas (por ejemplo, en México bajo la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, o en un estado de EE. UU. con ley de privacidad), puedes tener más derechos, y los respetaremos.</p>
+<p>Puedes pedir saber qué tenemos sobre tu número de cuenta, corregirlo, borrarlo u oponerte a su uso (derechos ARCO), escribiendo a <a href="mailto:sparkycontact@starclyffe.com">sparkycontact@starclyffe.com</a> con tu número de cuenta. Según dónde vivas (por ejemplo, en México bajo la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, o en un estado de EE. UU. con ley de privacidad), puedes tener más derechos, y los respetaremos.</p>
 
 <h2>11. Menores</h2>
 <p>Sparky Chicken no está dirigido a menores de 13 años y no recopilamos sus datos personales a sabiendas.</p>
@@ -145,7 +151,7 @@ footer .bar{justify-content:flex-start;gap:18px;flex-wrap:wrap}
 <p>Si este aviso cambia, la nueva versión se publicará aquí con una nueva fecha de vigencia.</p>
 </article>
 </main>
-<footer><div class="bar"><a href="./">Sparky Chicken</a><a href="terms.html">Terms · Términos</a><a href="privacy.html">Privacy · Privacidad</a><a href="mailto:info@starclyffe.com">info@starclyffe.com</a><span>© 2026 Starclyffe Inc.</span></div></footer>
+<footer><div class="bar"><a href="./">Sparky Chicken</a><a href="terms.html">Terms · Términos</a><a href="privacy.html">Privacy · Privacidad</a><a href="mailto:sparkycontact@starclyffe.com">sparkycontact@starclyffe.com</a><span>© 2026 Sparky Chicken by Wardenclyffe, Inc.</span></div></footer>
 
 <script>
 (function(){
@@ -156,7 +162,8 @@ footer .bar{justify-content:flex-start;gap:18px;flex-wrap:wrap}
   document.querySelectorAll('[data-lang]').forEach(function(e){e.hidden=e.getAttribute('data-lang')!==l});
   document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
   document.title=document.querySelector('[data-lang="'+l+'"] h1').textContent+' · Sparky Chicken';
-  try{localStorage.setItem('sc-lang',l)}catch(e){}}
+  try{localStorage.setItem('sc-lang',l)}catch(e){}
+  if(location.hash==='#ads'){var a=document.querySelector('[data-lang="'+l+'"] [data-anchor="ads"]');if(a)a.scrollIntoView();}}
  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.l)}});
  set(lang);
 })();
