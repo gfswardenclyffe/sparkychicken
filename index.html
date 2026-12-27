@@ -22,6 +22,7 @@
 html{scroll-padding-top:76px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
+.vid-wrap{max-width:960px;margin:28px auto 0}.vid-wrap video{width:100%;display:block;border-radius:20px;background:#1d1a5c;box-shadow:0 20px 50px rgba(28,26,94,.25)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,18px)}
 h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
 h1{font-size:clamp(36px,5.4vw,62px)}
@@ -241,6 +242,19 @@ footer .soon{font-size:12px;background:#ffffff1f;border-radius:999px;padding:1px
    </div>
   </div>
  </section>
+
+ <section id="pay-video">
+  <div class="wrap">
+   <p class="kicker" data-i18n="pv_k">How to pay</p>
+   <h2 data-i18n="pv_h">Add time in under a minute.</h2>
+   <p class="intro" data-i18n="pv_i">Our chickens walk you through it, from the app to "Paid until".</p>
+   <div class="vid-wrap">
+    <video id="pay-vid" controls playsinline preload="metadata" poster="assets/video/sparky-how-to-pay-en.jpg">
+     <source src="assets/video/sparky-how-to-pay-en.mp4" type="video/mp4">
+    </video>
+   </div>
+  </div>
+ </section>
 </main>
 
 <div id="consent" class="consent" role="dialog" aria-live="polite" aria-label="Cookies" hidden>
@@ -305,7 +319,7 @@ u3h:"Press Connect",u3p:"In a few seconds you're protected, with a post-quantum 
 dl_k:"Download",dl_h:"Get Sparky Chicken.",phone:"Phone",win_h:"Sparky Chicken for Windows",mac_h:"Sparky Chicken for macOS",beta:"Beta version 0.5",dl_btn:"Download",arm:"For ARM computers",intel:"For Intel Macs",win_first:"First time: if Windows shows \"Windows protected your PC\", choose More info, then Run anyway.",mac_first:"Open the download and drag Sparky Chicken to Applications. First time: if your Mac says it can't check the app, open System Settings, Privacy & Security, and choose Open Anyway.",
 ph_h:"iPhone and Android are coming.",ph_p:"The phone apps are next on the list. Join the waitlist and we'll let you know.",wl_phone:"My phone",wl_contact:"Email or account number (optional)",wl_btn:"Tell me when it's ready",wl_ok:"You're on the list. Thank you!",wl_err:"That didn't work. Try again, or email sparkycontact@starclyffe.com.",ck_p:"We use one cookie to know which ad brought you here, so we only pay for ads that work. It never sees what you do in the VPN.",ck_yes:"OK",ck_no:"No thanks",ck_more:"Learn more",invite:"Email us",
 
-pr_k:"Pricing",pr_h:"One fair price.",pr_i:"The same price for everyone. Pay monthly, or prepay 6 or 12 months.",pl_m:"Monthly",pl_m_n:"renews by card, cancel anytime",pl_6:"6 months",pl_12:"12 months",pl_once:"paid once",pay_btn:"Add time to my account",pr_free:"No contracts",pr_per:"per month",
+pv_k:"How to pay",pv_h:"Add time in under a minute.",pv_i:"Our chickens walk you through it, from the app to \u201cPaid until\u201d.",pr_k:"Pricing",pr_h:"One fair price.",pr_i:"The same price for everyone. Pay monthly, or prepay 6 or 12 months.",pl_m:"Monthly",pl_m_n:"renews by card, cancel anytime",pl_6:"6 months",pl_12:"12 months",pl_once:"paid once",pay_btn:"Add time to my account",pr_free:"No contracts",pr_per:"per month",
 pr_p:"Create your account in the app, then pay by card (US, Mexico or international), Apple Pay, Google Pay, Zelle, bank transfer (ACH, wire, SPEI) or a coffee. Card payments add your time in about a minute.",cf_btn:"Buy us a coffee",
 f_src:"Source code",f_pol:"Policies",f_priv:"Privacy policy",f_terms:"Terms of service",f_logs:"No-logs policy",soon:"soon",f_addr:"Address",f_tx:"Texas office",f_ca:"California office",f_follow:"Follow us",f_lang:"Language",
 legal:"© 2026 Team Starclyffe. All rights reserved.",legal2:"Sparky Chicken was born from the need for privacy in the coop, and the chickens support it."},
@@ -319,7 +333,7 @@ u3h:"Presiona Conectar",u3p:"En unos segundos estás protegido, con una llave po
 dl_k:"Descargar",dl_h:"Consigue Sparky Chicken.",phone:"Celular",win_h:"Sparky Chicken para Windows",mac_h:"Sparky Chicken para macOS",beta:"Versión beta 0.5",dl_btn:"Descargar",arm:"Para computadoras ARM",intel:"Para Mac con Intel",win_first:"La primera vez: si Windows muestra \"Windows protegió tu PC\", elige Más información y luego Ejecutar de todas formas.",mac_first:"Abre la descarga y arrastra Sparky Chicken a Aplicaciones. La primera vez: si tu Mac dice que no puede verificar la app, abre Configuración del Sistema, Privacidad y seguridad, y elige Abrir de todos modos.",
 ph_h:"iPhone y Android vienen en camino.",ph_p:"Las apps para celular son lo siguiente. Únete a la lista y te avisamos.",wl_phone:"Mi celular",wl_contact:"Correo o número de cuenta (opcional)",wl_btn:"Avísame cuando esté lista",wl_ok:"Ya estás en la lista. ¡Gracias!",wl_err:"No funcionó. Intenta otra vez o escribe a sparkycontact@starclyffe.com.",ck_p:"Usamos una cookie para saber qué anuncio te trajo, y así solo pagamos anuncios que funcionan. Nunca ve lo que haces en la VPN.",ck_yes:"Aceptar",ck_no:"No, gracias",ck_more:"Más información",invite:"Escríbenos",
 
-pr_k:"Precio",pr_h:"Un precio justo.",pr_i:"El mismo precio para todos. Paga cada mes, o adelanta 6 o 12 meses.",pl_m:"Mensual",pl_m_n:"se renueva con tarjeta, cancela cuando quieras",pl_6:"6 meses",pl_12:"12 meses",pl_once:"un solo pago",pay_btn:"Agregar tiempo a mi cuenta",pr_free:"Sin contratos",pr_per:"al mes",
+pv_k:"Cómo pagar",pv_h:"Agrega tiempo en menos de un minuto.",pv_i:"Nuestras gallinas te enseñan, desde la app hasta \u201cPagado hasta\u201d.",pr_k:"Precio",pr_h:"Un precio justo.",pr_i:"El mismo precio para todos. Paga cada mes, o adelanta 6 o 12 meses.",pl_m:"Mensual",pl_m_n:"se renueva con tarjeta, cancela cuando quieras",pl_6:"6 meses",pl_12:"12 meses",pl_once:"un solo pago",pay_btn:"Agregar tiempo a mi cuenta",pr_free:"Sin contratos",pr_per:"al mes",
 pr_p:"Crea tu cuenta en la app y paga con tarjeta (de EE. UU., México o internacional), Apple Pay, Google Pay, Zelle, transferencia (ACH, wire, SPEI) o un café. Con tarjeta, tu tiempo se suma en un minuto.",cf_btn:"Invítanos un café",
 f_src:"Código fuente",f_pol:"Políticas",f_priv:"Aviso de privacidad",f_terms:"Términos de servicio",f_logs:"Política sin registros",soon:"pronto",f_addr:"Dirección",f_tx:"Oficina en Texas",f_ca:"Oficina en California",f_follow:"Síguenos",f_lang:"Idioma",
 legal:"© 2026 Team Starclyffe. Todos los derechos reservados.",legal2:"Sparky Chicken nació de la necesidad de privacidad en el gallinero, y las gallinas la apoyan."}};
@@ -328,6 +342,7 @@ const t=k=>I18N[lang][k]??I18N.en[k];
 function setLang(l){lang=l;document.documentElement.lang=l;
  document.querySelectorAll('[data-i18n]').forEach(el=>{const v=t(el.dataset.i18n);if(v!==undefined)el.textContent=v;});
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));
+ const pv=document.getElementById('pay-vid');if(pv&&!pv.querySelector('source').getAttribute('src').includes('-'+l+'.mp4')&&pv.paused){pv.poster='assets/video/sparky-how-to-pay-'+l+'.jpg';pv.querySelector('source').src='assets/video/sparky-how-to-pay-'+l+'.mp4';pv.load();}
  try{localStorage.setItem('sc-lang',l);}catch(e){}}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 let saved=null;try{saved=localStorage.getItem('sc-lang');}catch(e){}
