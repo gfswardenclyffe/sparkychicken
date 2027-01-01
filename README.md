@@ -25,4 +25,4 @@ Email sparkycontact@starclyffe.com
 - Terms: https://sparkychicken.starclyffe.com/terms.html
 - Privacy: https://sparkychicken.starclyffe.com/privacy.html
 
-© 2026 Starclyffe Inc. All rights reserved.
+© 2026–2027 Sparky Chicken by Wardenclyffe, Inc. All rights reserved.
